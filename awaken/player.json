@@ -2,7 +2,7 @@
   "login": "QngDuc",
   "level": 7,
   "overall": "A",
-  "overallPercentile": 0.8936709146630832,
+  "overallPercentile": 0.8941548462907741,
   "layout": "bento_compact",
   "class": {
     "name": "Blade Master",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 251,
+      "value": 255,
       "rank": "B",
-      "percentile": 0.8530042959329189
+      "percentile": 0.8553374140445905
     },
     {
       "code": "AGI",
@@ -48,7 +48,15 @@
       "percentile": 0.6689367771328458
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "achievement",
+      "subject": "quest-hunter",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-01T07:41:17.227Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -68,7 +76,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 251
+      "value": 255
     },
     {
       "id": "unbroken",
@@ -88,7 +96,7 @@
     {
       "id": "weekend-warrior",
       "tier": 2,
-      "value": 32
+      "value": 31
     },
     {
       "id": "gate-opener",
@@ -143,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 62
+      "value": 63
     },
     {
       "id": "daily-grinder",
@@ -157,8 +165,8 @@
     },
     {
       "id": "quest-hunter",
-      "tier": 0,
-      "value": 49
+      "tier": 1,
+      "value": 50
     },
     {
       "id": "boss-slayer",
@@ -168,7 +176,7 @@
     {
       "id": "escape-artist",
       "tier": 1,
-      "value": 6
+      "value": 7
     },
     {
       "id": "collector",
@@ -178,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-30",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-11-29",
         "cleared": 0,
@@ -452,12 +465,12 @@
     "perfectDays": 7,
     "run": 0,
     "bestRun": 2,
-    "questsDone": 49,
+    "questsDone": 50,
     "bosses": [
       "2026-11-09",
       "2026-10-12"
     ],
-    "escapes": 6,
+    "escapes": 7,
     "kinds": [
       "contribute",
       "three",
@@ -468,5 +481,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-11-29T23:05:34.551Z"
+  "syncedAt": "2026-12-01T07:41:17.227Z"
 }
