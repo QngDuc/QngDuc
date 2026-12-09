@@ -2,7 +2,7 @@
   "login": "QngDuc",
   "level": 7,
   "overall": "A",
-  "overallPercentile": 0.895404149608966,
+  "overallPercentile": 0.8960072937535541,
   "layout": "bento_compact",
   "class": {
     "name": "Blade Master",
@@ -13,15 +13,15 @@
   "stats": [
     {
       "code": "STR",
-      "value": 265,
+      "value": 268,
       "rank": "B",
-      "percentile": 0.8609108663791385
+      "percentile": 0.8625143771799718
     },
     {
       "code": "AGI",
-      "value": 9,
+      "value": 10,
       "rank": "B",
-      "percentile": 0.8086320323709035
+      "percentile": 0.8201730550278873
     },
     {
       "code": "INT",
@@ -51,32 +51,39 @@
   "events": [
     {
       "kind": "achievement",
-      "subject": "quest-hunter",
+      "subject": "yolo",
+      "from": "1",
+      "to": "2",
+      "at": "2026-12-09T02:31:07.642Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "flawless",
       "from": "0",
-      "to": "1",
-      "at": "2026-12-01T07:41:17.227Z"
+      "to": "3",
+      "at": "2026-12-09T02:31:07.642Z"
     }
   ],
   "achievements": [
     {
       "id": "pull-shark",
       "tier": 1,
-      "value": 9
+      "value": 10
     },
     {
       "id": "quickdraw",
       "tier": 2,
-      "value": 6
+      "value": 7
     },
     {
       "id": "yolo",
-      "tier": 1,
-      "value": 9
+      "tier": 2,
+      "value": 10
     },
     {
       "id": "relentless",
       "tier": 1,
-      "value": 265
+      "value": 268
     },
     {
       "id": "unbroken",
@@ -96,7 +103,7 @@
     {
       "id": "weekend-warrior",
       "tier": 2,
-      "value": 34
+      "value": 33
     },
     {
       "id": "gate-opener",
@@ -110,8 +117,8 @@
     },
     {
       "id": "flawless",
-      "tier": 0,
-      "value": 0
+      "tier": 3,
+      "value": 100
     },
     {
       "id": "healer",
@@ -151,12 +158,12 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 65
+      "value": 66
     },
     {
       "id": "daily-grinder",
       "tier": 1,
-      "value": 8
+      "value": 9
     },
     {
       "id": "perfect-week",
@@ -166,7 +173,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 59
+      "value": 62
     },
     {
       "id": "boss-slayer",
@@ -186,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-08",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-12-07",
         "cleared": 2,
@@ -480,17 +492,12 @@
         "date": "2026-10-09",
         "cleared": 3,
         "total": 3
-      },
-      {
-        "date": "2026-10-08",
-        "cleared": 2,
-        "total": 3
       }
     ],
-    "perfectDays": 8,
-    "run": 0,
+    "perfectDays": 9,
+    "run": 1,
     "bestRun": 2,
-    "questsDone": 59,
+    "questsDone": 62,
     "bosses": [
       "2026-11-30",
       "2026-11-09",
@@ -507,5 +514,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-12-08T05:39:53.758Z"
+  "syncedAt": "2026-12-09T02:31:07.642Z"
 }
