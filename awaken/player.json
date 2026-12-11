@@ -2,7 +2,7 @@
   "login": "QngDuc",
   "level": 7,
   "overall": "A",
-  "overallPercentile": 0.8960072937535541,
+  "overallPercentile": 0.8965429558196335,
   "layout": "bento_compact",
   "class": {
     "name": "Blade Master",
@@ -13,15 +13,15 @@
   "stats": [
     {
       "code": "STR",
-      "value": 268,
+      "value": 270,
       "rank": "B",
-      "percentile": 0.8625143771799718
+      "percentile": 0.8635666077207775
     },
     {
       "code": "AGI",
-      "value": 10,
+      "value": 11,
       "rank": "B",
-      "percentile": 0.8201730550278873
+      "percentile": 0.8306050515402306
     },
     {
       "code": "INT",
@@ -68,22 +68,22 @@
     {
       "id": "pull-shark",
       "tier": 1,
-      "value": 10
+      "value": 11
     },
     {
       "id": "quickdraw",
       "tier": 2,
-      "value": 7
+      "value": 8
     },
     {
       "id": "yolo",
       "tier": 2,
-      "value": 10
+      "value": 11
     },
     {
       "id": "relentless",
       "tier": 1,
-      "value": 268
+      "value": 270
     },
     {
       "id": "unbroken",
@@ -93,12 +93,12 @@
     {
       "id": "night-owl",
       "tier": 0,
-      "value": 14
+      "value": 15
     },
     {
       "id": "early-bird",
       "tier": 0,
-      "value": 2
+      "value": 1
     },
     {
       "id": "weekend-warrior",
@@ -158,7 +158,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 66
+      "value": 67
     },
     {
       "id": "daily-grinder",
@@ -173,7 +173,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 64
+      "value": 65
     },
     {
       "id": "boss-slayer",
@@ -193,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-10",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-09",
         "cleared": 2,
@@ -487,17 +492,12 @@
         "date": "2026-10-11",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-10",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 9,
     "run": 0,
     "bestRun": 2,
-    "questsDone": 64,
+    "questsDone": 65,
     "bosses": [
       "2026-11-30",
       "2026-11-09",
@@ -514,5 +514,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-12-10T06:47:56.991Z"
+  "syncedAt": "2026-12-11T08:30:20.250Z"
 }
