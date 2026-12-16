@@ -48,22 +48,7 @@
       "percentile": 0.6689367771328458
     }
   ],
-  "events": [
-    {
-      "kind": "achievement",
-      "subject": "yolo",
-      "from": "1",
-      "to": "2",
-      "at": "2026-12-09T02:31:07.642Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "flawless",
-      "from": "0",
-      "to": "3",
-      "at": "2026-12-09T02:31:07.642Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -193,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-15",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-14",
         "cleared": 0,
@@ -487,11 +477,6 @@
         "date": "2026-10-16",
         "cleared": 3,
         "total": 3
-      },
-      {
-        "date": "2026-10-15",
-        "cleared": 2,
-        "total": 3
       }
     ],
     "perfectDays": 9,
@@ -515,5 +500,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-12-15T13:16:41.798Z"
+  "syncedAt": "2026-12-16T07:59:50.333Z"
 }
